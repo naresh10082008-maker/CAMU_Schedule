@@ -1,5 +1,5 @@
 # Ex08 CAMU Schedule using Bootstrap
-## Date: 05-12-2026
+## Date: 08-12-2026
 
 ## AIM:
 To design a responsive and visually appealing CAMU Schedule using Bootstrap.
@@ -32,6 +32,7 @@ Publish the website in the LocalHost.
 
 ## PROGRAM :
 ```
+<!DOCTYPE html>
 <html>
 <head>
     <title>TIME TABLE</title>
@@ -41,7 +42,7 @@ Publish the website in the LocalHost.
 </head>
 <body>
     <center>
-        <h1>TIME TABLE - AAKASH M (26001770)</h1>
+        <h1>TIME TABLE - NARESH S (26009381)</h1>
         <table class="table">
             <tr class="bg-primary">
                 <th>DAY / TIME</th>
@@ -53,51 +54,51 @@ Publish the website in the LocalHost.
             </tr>
             <tr class="bg-success">
                 <th>MONDAY</th>
+                <td>WEB</td>
                 <td>FREE</td>
                 <td>MENTOR MEET</td>
                 <td>FREE</td>
-                <td>FREE</td>
-                <td>DE</td>
+                <td>COMPUTER ARCHITECTURE</td>
             </tr>
             <tr class="bg-danger">
                 <th>TUESDAY</th>
-                <td>FREE</td>
-                <td>CALCULUS</td>
+                <td>CDS</td>
+                <td>GERMAN</td>
                 <td>MENTOR MEET</td>
-                <td>CALCULUS</td>
-                <td>PYTHON</td>
+                <td>CYBER LAW</td>
+                <td>WEB</td>
             </tr>
             <tr class="bg-info">
                 <th>WEDNESDAY</th>
+                <td>CYBER LAW</td>
                 <td>FREE</td>
                 <td>MENTOR MEET</td>
                 <td>FREE</td>
-                <td>FREE</td>
-                <td>B.EEE</td>
+                <td>PYTHON</td>
             </tr>
             <tr class="bg-warning">
                 <th>THURSDAY</th>
-                <td>ENGLISH</td>
-                <td>PYTHON</td>
+                <td>WEB</td>
+                <td>GERMAN</td>
                 <td>MENTOR MEET</td>
-                <td>FREE</td>
-                <td>DE</td>
+                <td>ENGLISH</td>
+                <td>COMPUTER ARCHITECTURE</td>
             </tr>
-             <tr class="bg-success">
+            <tr class="bg-success">
                 <th>FRIDAY</th>
-                <td>ENGLISH</td>
+                <td>WEB</td>
                 <td>FREE</td>
                 <td>MENTOR MEET</td>
-                <td>FWAD</td>
-                <td>EDM</td>
+                <td>FREE</td>
+                <td>PYTHON</td>
             </tr>
-               <tr class="bg-danger">
+            <tr class="bg-danger">
                 <th>SATURDAY</th>
                 <td>PYTHON</td>
-                <td>FWAD</td>
-                <td>MENTOR MEET</td>
-                <td>FWAD</td>
-                <td>EDM</td>
+                <td>FREE</td>
+                <td>FREE</td>
+                <td>German</td>
+                
             </tr>
         </table>
         <br>
@@ -118,7 +119,7 @@ Publish the website in the LocalHost.
                 <td>19AI302</td>
                 <td>Engineering Design and Modelling (EDM)</td>
             </tr>
-            <tr class="bg-failure">
+            <tr class="bg-warning">
                 <th>3</th>
                 <td>19AI301</td>
                 <td>Python Programming (PYTHON)</td>
@@ -144,6 +145,9 @@ Publish the website in the LocalHost.
                 <td>Digital Electronics (D.E)</td>
             </tr>
         </table>
+        <footer>
+            <p>&copy; 2026 NARESH S. All rights reserved.</p>
+        </footer>
     </center>
 </body>
 </html>
@@ -153,10 +157,12 @@ Publish the website in the LocalHost.
 
 Page Side : 
 
-![alt text](image.png)
+<img width="1915" height="960" alt="Screenshot 2026-12-08 232324" src="https://github.com/user-attachments/assets/5706481a-e15b-4a18-975c-574fc77fa63e" />
+
 
 Server side : 
 
-![alt text](image-1.png)
+<img width="1912" height="1005" alt="Screenshot 2026-12-08 232343" src="https://github.com/user-attachments/assets/971d1359-10f6-4f73-a029-e61fd5d57878" />
+
 ## RESULT:
 A responsive and visually appealing CAMU Schedule web page using Bootstrap is designed successfully.
